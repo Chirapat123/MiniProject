@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+  <head> 
+    
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> 
+    <style type="text/css">
+      html{
+        height: 100%;
+      }
+      body{
+        margin: 0px;
+        height: 100%;
+      }
+      #map{
+        height: 100%;
+      }
+    </style>
+    <title>Myweb</title>
+  </head>
+  <body onload="init();">
+    <div id="map"></div> 
+
+    <script type="text/javascript" src="https://api.longdo.com/map3/?key=66fb3e413b498bfe4ea9b4051ec1cee8"></script>
+    <script> 
+    function init() {
+    var map = new longdo.Map({
+      placeholder: document.getElementById ('map')
+        }); 
+      } 
+    </script>
+    <div id="root"></div>
+  </body>
+</html>
